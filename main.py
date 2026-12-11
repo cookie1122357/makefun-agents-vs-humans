@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 
 SENTENCE = (
-    "Agents will ship better everyday apps by the end of 2027 because "
-    "they iterate all night, while humans spend the morning arguing "
-    "about the roadmap in a meeting."
+    "By end-2027 agents will ship better everyday apps: they can fix "
+    "a thousand tiny annoyances overnight, while humans are still "
+    "scheduling the meeting to discuss them."
 )
 MAX_LEN = 180
 
